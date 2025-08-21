@@ -1,0 +1,62 @@
+//Assign 1
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // The script is before the h1 element and cannot read it
+        // document.getElementById("el").style.color = "red";
+    </script>
+</head>
+<body>
+    <!-- Assign one -->
+    <!-- <h1 id="el">Page Title</h1> -->
+    <script src="main.js"></script>
+</body>
+</html>
+
+// Assign 2
+document.write("<h1>Elzero</h1>");
+document.querySelector("h1").style.color = 'blue';
+document.querySelector("h1").style.fontSize = '80px';
+document.querySelector("h1").style.fontWeight = 'bold';
+document.querySelector("h1").style.textAlign = 'center';
+document.querySelector("h1").style.fontFamily = 'arial';
+
+// Assign 3
+console.log("%cElzero %cWeb %cSchool",
+     "color: red; font-size: 40px",
+      "color: green; font-size: 40px; font-weight: bold;",
+       "color: white; font-size: 40px; background-color: blue");
+
+// Assign 4
+console.group("Group 1");
+console.log("Message One");
+console.log("Message Two");
+console.group("Child Group");
+console.log("Message One");
+console.log("Message Two");
+console.group("Grand Child Group");
+console.log("Message One");
+console.log("Message Two");
+console.groupEnd();
+console.groupEnd();
+console.groupEnd();
+console.group("Group 2");
+console.log("Message One");
+console.log("Message Two");
+console.groupEnd();
+
+
+// Assign 5
+
+console.table(["Elzero", "Mostafa", "Alaa", "Ahmed", "Selim"]);
+
+// Assign 6
+// console.log("Iam In Console");
+// document.write("Iam In Page");
+/* console.log("Iam In Console");
+document.write("Iam In Page"); */

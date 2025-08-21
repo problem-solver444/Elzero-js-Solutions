@@ -1,0 +1,75 @@
+//Q2
+// let myReq= new XMLHttpRequest();
+// myReq.open("GET","articles.json");
+// myReq.send();
+// console.log(myReq);
+// myReq.onreadystatechange =function(){
+//     if(this.readyState==4&&this.status==200){
+//         console.log(this.responseText);
+//         setTimeout(()=> {
+//             console.log("Data Loaded");
+//         },0)
+//     }
+// }
+// console.log("=================================================================================")
+
+//Q3
+// let myReq= new XMLHttpRequest();
+// myReq.open("GET","articles.json");
+// myReq.send();
+// console.log(myReq);
+// myReq.onreadystatechange =function(){
+//     if(this.readyState==4&&this.status==200){
+//         let mainData=JSON.parse(this.responseText);
+//         console.log(mainData);
+//         for(let i=0;i<mainData.length;i++){
+//             mainData[i].category="All";
+//         }
+//         console.log(mainData);
+
+//         let updatedData=JSON.stringify(mainData);
+//         console.log(updatedData);
+//     }
+// }
+
+
+"================================================================================="
+// let myRequest = new XMLHttpRequest();
+// myRequest.open("GET","articles.json");
+// myRequest.send();
+
+
+// myRequest.onreadystatechange = function(){
+//     if(this.readyState === 4 && this.status === 200){
+//         let minData = JSON.parse(this.responseText);
+//         let div = document.createElement("div");
+//         div.id = "data";
+
+//         for(let i = 0; i < minData.length; i++){
+//             let title = document.createElement("h2");
+//             let titleText = document.createTextNode(minData[i].title);
+//             title.appendChild(titleText);
+
+//             let body = document.createElement("p");
+//             let bodyText = document.createTextNode(minData[i].body);
+//             body.appendChild(bodyText);
+
+//             let category = document.createElement("p");
+//             let categoryText = document.createTextNode(minData[i].category);
+//             category.appendChild(categoryText);
+
+//             let author = document.createElement("p");
+//             let authorText = document.createTextNode(minData[i].author);
+//             author.appendChild(authorText);
+
+//             let data = document.createElement("div");
+//             data.appendChild(title);
+//             data.appendChild(body );
+//             data.appendChild(category);
+//             data.appendChild(author);
+
+//             div.appendChild(data);
+//             document.body.appendChild(div);
+//         }
+//     }
+// }

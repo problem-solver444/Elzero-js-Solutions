@@ -1,0 +1,100 @@
+//Q1
+let start = 10;
+let end = 100;
+let exclude = 40;
+
+
+for(let i=start;i<=end;i+=start){
+    if(i!=exclude){
+        console.log(`${i} \n`);
+    }
+}
+
+console.log("=".repeat(50));
+//Q2
+let start2 = 10;
+let end2 = 0;
+let stop2 = 3;
+
+for(let j=start2;j>=end2;j--){
+if(j!=stop2){
+    if(j<10){
+console.log(`0${j}\n`);
+
+    }else{
+        console.log(`${j} \n`);
+
+    }
+}else{
+    break;
+}
+}
+console.log("=".repeat(50));
+
+//Q3
+let start3 = 1;
+let end3 = 6;
+let breaker3 = 2;
+for(let k=start3;k<=end3;k++){
+        console.log(`${k}\n`)
+    for(let a1=breaker3;a1<=4;a1+=2){
+        console.log(`-- ${a1}\n`)
+    }
+}
+
+console.log("=".repeat(50));
+
+//Q4
+let index = 10;
+let jump = 2;
+
+for (;;) {
+    if(index==jump){
+        break;
+    }else{
+        console.log(index+"\n");
+    }
+    index-=2;
+}
+
+console.log("=".repeat(50));
+//Q5
+let friends = ["Ahmed", "Sayed", "Eman", "Mahmoud", "Ameer", "Osama", "Sameh"];
+let letter = "a";
+let count =friends.length-friends.length  +1;
+for(let m=friends.length-friends.length; m<friends.length;m++){
+    if(!(friends[m].toLowerCase)().startsWith(letter)){
+    console.log(`${count} => ${friends[m]}`);
+    count++;
+}
+}
+
+console.log("=".repeat(50));
+
+//Q6
+let swappedName = "elZerO";
+let result = "";
+
+for (let z = 0; z < swappedName.length; z++) {
+  if (swappedName[z] === swappedName[z].toLowerCase()) {
+    result += swappedName[z].toUpperCase();
+  } else {
+    result += swappedName[z].toLowerCase();
+  }
+}
+
+console.log(result); 
+
+
+console.log("=".repeat(50));
+
+//Q7
+
+
+let start5 = 0;
+let mix = [1, 2, 3, "A", "B", "C", 4];
+for(let l=start5;l<mix.length;l++ ){
+    if( mix[l]!=1 && typeof mix[l] =='number' ){
+        console.log(mix[l]);
+    }
+}

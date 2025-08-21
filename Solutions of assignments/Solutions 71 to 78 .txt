@@ -1,0 +1,63 @@
+let mix = [1, 2, 3, "E", 4, "l", "z", "e", "r", 5, "o"];
+let newArray = [];
+newArray = mix
+  .map(function (ele) {
+    return isNaN(ele) ? ele : "";
+  })
+  .reduce(function (acc, cur) {
+    return `${acc}${cur}`;
+  });
+
+console.log(newArray);
+
+//Q2
+let myString = "EElllzzzzzzzeroo";
+
+let newString = myString
+  .split("")
+  .filter(function (ele, index) {
+    return myString.indexOf(ele) === index;
+  })
+  .reduce(function (acc, current) {
+    return acc + current;
+  });
+
+console.log(newString);
+//Q3
+let myArray = ["E", "l", "z", ["e", "r"], "o"];
+
+let newstring = myArray.reduce(function (acc, cur) {
+  if (Array.isArray(cur)) {
+    return `${acc}${cur.join("")}`;
+  } else {
+    return `${acc}${cur}`;
+  }
+}, "");
+
+console.log(newString); // Elzero
+//Q4
+let numsAndStrings = [1, 10, -10, -20, 5, "A", 3, "B", "C"];
+
+let newArray3 = numsAndStrings
+  .filter(function (ele) {
+    return !isNaN(ele);
+  })
+  .map(function (ele) {
+    return -ele;
+  });
+console.log(newArray3);
+// [-1, -10, 10, 20, -5, -3]
+
+//Q5
+let nums = [2, 12, 11, 5, 10, 1, 99];
+let newans = nums.reduce(function (acc, cur) {
+  if (cur % 2 == 0) {
+    acc *= cur;
+  } else {
+    acc += cur;
+  }
+  return acc;
+}, 1);
+
+console.log(newans);
+// 500

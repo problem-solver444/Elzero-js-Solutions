@@ -1,0 +1,86 @@
+//Q1
+let setOfNumbers= new Set()
+setOfNumbers.add(10);
+setOfNumbers.add(20);
+setOfNumbers.add(setOfNumbers.size);
+let newArray=Array.from(setOfNumbers);
+console.log(setOfNumbers);
+console.log(newArray[newArray.length -1]);
+
+console.log("=".repeat(50));
+
+//Q2
+let myFriends = ["Osama", "Ahmed", "Sayed", "Sayed", "Mahmoud", "Osama"];
+
+console.log( Array.from(new Set(myFriends)).sort());
+// (4) ['Ahmed', 'Mahmoud', 'Osama', 'Sayed']
+
+console.log("=".repeat(50));
+//Q3
+let myInfo = {
+  username: "Osama",
+  role: "Admin",
+  country: "Egypt",
+};
+
+// تحويل الـ Object إلى Map
+console.log(Object.entries(myInfo));
+let myMap = new Map(Object.entries(myInfo));
+
+// المخرجات المطلوبة
+console.log(myMap); // السطر الأول: طباعة محتوى الـ Map
+console.log(myMap.size); // السطر الثاني: طباعة عدد عناصر الـ Map
+console.log(myMap.has('role')); // السطر الثالث: فحص وجود عنصر بإسم role
+
+
+console.log("=".repeat(50));
+
+let x =new Set();
+//Q4
+let theNumber = 100020003000;
+
+let result = [...new Set( ...[theNumber.toString()] ) ].filter(function(el){return +el}).join("");
+console.log(result);
+// Needed Output
+// 123
+
+//Q5
+let theName = "Elzero";
+
+// Needed Output
+// ['E', 'l', 'z', 'e', 'r', 'o']
+//1
+console.log(theName.split(""));
+//2
+console.log(...[theName.split("")]);
+//3
+console.log(Array.from(theName));
+//4
+console.log([...theName]);
+//5
+console.log(Object.values(theName));
+
+//Q6
+// let chars = ["A", "B", "C", "D", "E", 10, 15, 6];
+// console.log(chars.copyWithin(3,0));
+// // Needed Output
+// ['A', 'B', 'C', 'A', 'B', 'C', 'D', 'E']
+
+//skip
+
+
+// Q7
+let numsOne = [1, 2, 3];
+let numsTwo = [4, 5, 6];
+console.log(numsOne.concat(numsTwo));
+console.log([...numsOne,...numsTwo]);
+numsOne.push(...numsTwo);
+console.log(numsOne);
+// Needed Output
+[1, 2, 3, 4, 5, 6]
+
+//Q8
+let n1 = [10, 30, 10, 20];
+let n2 = [30, 20, 10];
+
+console.log(Number(Math.max(...n1)) * [...n1, ...n2].length);
